@@ -1,0 +1,8 @@
+C:\Users\bgera\OneDrive\Documentos\Univeridad\Progra\Proyecto de Catedra\InventarioFarmacia\obj\Debug\InventarioFarmacia.csproj.AssemblyReference.cache
+C:\Users\bgera\OneDrive\Documentos\Univeridad\Progra\Proyecto de Catedra\InventarioFarmacia\obj\Debug\InventarioFarmacia.csproj.CoreCompileInputs.cache
+C:\Users\bgera\OneDrive\Documentos\Univeridad\Progra\Proyecto de Catedra\InventarioFarmacia\bin\Debug\InventarioFarmacia.exe.config
+C:\Users\bgera\OneDrive\Documentos\Univeridad\Progra\Proyecto de Catedra\InventarioFarmacia\bin\Debug\InventarioFarmacia.exe
+C:\Users\bgera\OneDrive\Documentos\Univeridad\Progra\Proyecto de Catedra\InventarioFarmacia\bin\Debug\InventarioFarmacia.pdb
+C:\Users\bgera\OneDrive\Documentos\Univeridad\Progra\Proyecto de Catedra\InventarioFarmacia\obj\Debug\InventarioFarmacia.exe
+C:\Users\bgera\OneDrive\Documentos\Univeridad\Progra\Proyecto de Catedra\InventarioFarmacia\obj\Debug\InventarioFarmacia.pdb
+C:\Users\bgera\OneDrive\Documentos\Univeridad\Progra\Proyecto de Catedra\InventarioFarmacia\obj\Debug\InventarioFarmacia.exe.config
